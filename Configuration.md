@@ -16,7 +16,7 @@ The following optional keys are available:
 
 ## Networks
 
-IRC networks are listed in a `[user.username.net.netname]` table.
+IRC networks are configured in `[user.username.net.netname]` tables.
 
 The following keys are required for networks:
 * `nick` -- Primary nick to use.
