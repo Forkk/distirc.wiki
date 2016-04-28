@@ -31,3 +31,17 @@ The following optional keys are available:
 * `realname` -- Real name to set. Defaults to `nick` if not set.
 * `channels` -- A list of channels to join on connect.
 * `password` -- Password to use to connect to the server.
+
+
+# Configuring the Client
+
+The terminal client's config file is located in `$XDG_CONFIG_HOME/distirc-client/config.toml`.
+It should look something like this:
+
+```
+[core]
+user = "forkk"
+pass = "hunter2"
+host = "localhost"
+port = 4242
+```
